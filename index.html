@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="skip-link">
 
   <header class="site-header" role="banner">
     <div class="wrapper">
@@ -15,8 +15,13 @@
       <p class="subtitle">Grangegorman • Bolton St • Tallaght • Blanchardstown</p>
     </div>
   </header>
-
-  <nav class="main-nav" aria-label="Main navigation">
+</nav>
+<main id="main-content" tabindex="-1">
+  <div class="wrapper">
+    <h2>Welcome to Campus Life Companion</h2>
+    <p>Your student dashboard for TU Dublin campuses.</p>
+  </div>
+</main>
     <div class="wrapper">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
@@ -42,33 +47,43 @@
             <form id="signup" aria-labelledby="form-heading">
               <h3 id="form-heading">Create your account</h3>
               <div class="form-group">
+                <label for="name">Name</label>
                 <input type="text" id="name" name="name" required autocomplete="name">
+              <div class="form-group">
+               <label for="sid">Student ID</label>
+               <input type="text" id="sid" name="sid" required autocomplete="username">
+                </div>
+              <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
               </div>
               <div class="form-group">
-                <input type="text" id="sid" name="sid" required autocomplete="username">
+              <label for="course">Course</label>
+              <input type="text" id="course" name="course">
               </div>
+               <div class="form-group">
+              <label for="year">Year of study</label>
+              <select id="year" name="year">
+              <option value="">Select year</option>
+               <option value="1">Year 1</option>
+                <option value="2">Year 2</option>
+               <option value="3">Year 3</option>
+               <option value="4">Year 4</option>
+              </select>
+               </div>
+              
               <div class="form-group">
-                <input type="email" id="email" name="email" required autocomplete="email">
-              </div>
-              <div class="form-group">
-                <input type="text" id="course" name="course">
-              </div>
-              <div class="form-group">
-                <select id="year" name="year">
-                  <option value="">Select year</option>
-                  <option value="1">Year 1</option>
-                  <option value="2">Year 2</option>
-                  <option value="3">Year 3</option>
-                  <option value="4">Year 4</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <input type="checkbox" name="location" id="location">
-                <span>Share location for personalised campus recommendations (optional)</span>
-              </div>
-              <div class="form-group">
-                <input type="checkbox" name="ai" id="ai">
-                <span>Enable AI recommendations based on my course and interests</span>
+              <input type="checkbox" name="location" id="location">
+               <label for="location">
+               Share location for personalised campus recommendations (optional)
+           </label>
+             </div>
+
+            <div class="form-group">
+            <input type="checkbox" name="ai" id="ai">
+            <label for="ai">
+              Enable AI recommendations based on my course and interests
+             </label>
               </div>
               <button type="submit">Create account</button>
             </form>
